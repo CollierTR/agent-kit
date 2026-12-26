@@ -23,6 +23,7 @@ rules/                Cursor rules (source; link into a project or ~/.cursor/rul
 | `suggest-commits` | Propose commit messages and staging groups from the current diff, matched to the repo's history style. |
 | `prototype` | Build throwaway logic or UI prototypes to answer a design question. |
 | `color-picker` | Throwaway floating color picker for one live target; apply the chosen hex and delete the scaffolding. |
+| `ui-screenshot` | Capture UI screenshots during remote development (web via Playwright, Android emulator/device via adb) and share Tailscale/LAN URLs. |
 
 ### Productivity
 

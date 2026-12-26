@@ -1,0 +1,3 @@
+interface:
+  display_name: "UI Screenshot"
+  short_description: "Capture UI screenshots and share Tailscale/LAN URLs"
